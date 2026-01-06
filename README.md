@@ -40,5 +40,5 @@ It retrieves relevant information from a set of documents and generates grounded
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/mini-rag-chatbot.git
+git clone https://github.com/Hasmitha/mini-rag-chatbot.git
 cd mini-rag-chatbot
